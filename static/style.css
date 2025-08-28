@@ -1,0 +1,52 @@
+/* Estilos personalizados */
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
+
+/* Navbar personalizada */
+.custom-navbar {
+    background: linear-gradient(90deg, #0a2449, #1e5f99);
+}
+
+.custom-navbar .nav-link,
+.custom-navbar .navbar-brand {
+    color: #fff !important;
+}
+
+.custom-navbar .nav-link:hover {
+    color: #cce5ff !important;
+}
+
+/* Botones personalizados */
+.btn-usta {
+    background-color: #0a2449;
+    border-color: #0a2449;
+    color: white;
+}
+
+.btn-usta:hover {
+    background-color: #1e5f99;
+    border-color: #1e5f99;
+    color: white;
+}
+
+/* Tarjetas con efecto hover */
+.card-hover {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-hover:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Footer fijo en la parte inferior */
+footer {
+    margin-top: auto;
+}

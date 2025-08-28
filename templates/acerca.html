@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+
+{% block title %}Acerca{% endblock %}
+
+{% block content %}
+<div class="container text-center">
+    <h1 class="display-5">Acerca de la aplicación</h1>
+    <p class="lead mt-3">
+        Esta aplicación fue desarrollada como ejemplo práctico usando 
+        <strong>Flask</strong>, <strong>Jinja</strong> y <strong>Bootstrap 5</strong>.
+    </p>
+    <div class="row mt-5">
+        <div class="col-md-6 mb-4">
+            <div class="card card-hover h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Tecnologías</h5>
+                    <ul class="list-unstyled">
+                        <li>Python Flask</li>
+                        <li>Jinja2 Templates</li>
+                        <li>Bootstrap 5</li>
+                        <li>MySQL Database</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-6 mb-4">
+            <div class="card card-hover h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Características</h5>
+                    <ul class="list-unstyled">
+                        <li>Formulario de contacto</li>
+                        <li>Panel de administración</li>
+                        <li>Diseño responsive</li>
+                        <li>Base de datos MySQL</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

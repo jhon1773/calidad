@@ -1,0 +1,42 @@
+{% extends "base.html" %}
+
+{% block title %}Nuestro Equipo{% endblock %}
+
+{% block content %}
+<div class="container">
+    <h1 class="display-5 text-center mb-5">Nuestro Equipo</h1>
+    <p class="lead text-center mb-5">
+        Conoce a las personas que hacen posible nuestro trabajo.
+    </p>
+    
+    <div class="row">
+        <div class="col-md-4 mb-4">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Juan Pérez</h5>
+                    <p class="text-muted">Desarrollador Senior</p>
+                    <p class="card-text">5 años de experiencia en desarrollo web con Python y Flask.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">María García</h5>
+                    <p class="text-muted">Especialista en BD</p>
+                    <p class="card-text">Experta en administración de bases de datos MySQL y PostgreSQL.</p>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-4">
+            <div class="card card-hover h-100">
+                <div class="card-body text-center">
+                    <h5 class="card-title">Carlos López</h5>
+                    <p class="text-muted">Diseñador UX/UI</p>
+                    <p class="card-text">Especialista en experiencia de usuario e interfaces atractivas.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}
